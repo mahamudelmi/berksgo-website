@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="40" viewBox="0 0 120 40" role="img" aria-label="Download on the App Store">
+  <rect width="120" height="40" rx="6" fill="#000"/>
+  <rect x=".5" y=".5" width="119" height="39" rx="5.5" fill="none" stroke="#a6a6a6" stroke-width="1"/>
+  <g fill="#fff">
+    <path d="M23.16 8.62c1.2 0 2.7.82 3.59 1.87-.1.06-2.15 1.25-2.13 3.74.21 2.97 2.6 3.96 2.63 3.97-.02.06-.41 1.4-1.35 2.77-.81 1.18-1.66 2.36-2.99 2.38-1.31.03-1.73-.78-3.23-.78-1.49 0-1.96.76-3.2.81-1.28.05-2.26-1.28-3.08-2.45-1.68-2.4-2.96-6.78-1.24-9.74.86-1.47 2.39-2.4 4.05-2.43 1.27-.02 2.46.85 3.23.85.77 0 2.21-1.05 3.72-.99zM20.4 6.2c.69-.83 1.15-1.99 1.02-3.14-1 .04-2.2.66-2.91 1.49-.64.74-1.2 1.93-1.05 3.06 1.11.09 2.25-.56 2.94-1.41z"/>
+    <text x="32.2" y="16.2" font-family="Helvetica, Arial, sans-serif" font-size="8.2" font-weight="400">Download on the</text>
+    <text x="32.2" y="30.4" font-family="Helvetica, Arial, sans-serif" font-size="14.4" font-weight="600" letter-spacing="-.3">App Store</text>
+  </g>
+</svg>

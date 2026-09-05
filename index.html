@@ -16,13 +16,7 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="/" aria-label="BerksGo home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" role="img">
-            <path d="M32 4C18.7 4 8 14.7 8 28c0 17.4 24 32 24 32s24-14.6 24-32C56 14.7 45.3 4 32 4Z" fill="currentColor"/>
-            <path d="M18 31c6-10 14-15 28-16-7 4-12 9-16 16h10l-16 18 4-14H18Z" class="brand-road"/>
-          </svg>
-        </span>
-        <span>BerksGo</span>
+        <img class="brand-logo" src="assets/images/berksgo-logo.png" alt="BerksGo" width="1024" height="1024" />
       </a>
 
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
@@ -47,8 +41,8 @@
             BerksGo is a transportation technology platform being developed to improve dependable ride access in Berks County and surrounding communities.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Contact BerksGo</a>
-            <a class="button button-secondary" href="#about">Learn more</a>
+            <a class="button button-primary" href="#contact">Contact BerksGo <span class="button-arrow" aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#about">Learn more <span class="button-arrow" aria-hidden="true">→</span></a>
           </div>
           <p class="launch-note">BerksGo is currently preparing for beta testing. Ride service is not yet open to the public.</p>
         </div>
@@ -63,10 +57,28 @@
           <p>Our goal is simple: make local and longer-distance transportation easier to find while creating a fair, transparent experience for both riders and drivers.</p>
           <div class="stat-row">
             <div><strong>Local</strong><span>Community focus</span></div>
+            <div><strong>Dependable</strong><span>Reliable ride access</span></div>
             <div><strong>Clear</strong><span>Up-front trip details</span></div>
-            <div><strong>Fair</strong><span>Driver-focused design</span></div>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <section class="promo-section" aria-label="BerksGo app preview and download">
+      <div class="container">
+        <figure class="promo-frame">
+          <img
+            class="promo-image"
+            src="assets/images/berksgo-homepage-promo.png"
+            alt="BerksGo promotional graphic featuring the app, local Berks County landmarks, and ride-request features"
+            width="1024"
+            height="499"
+          />
+        </figure>
+        <div class="store-badges" role="group" aria-label="App store download badges">
+          <img class="store-badge" src="assets/images/badge-app-store.svg" alt="Download on the App Store" width="120" height="40" />
+          <img class="store-badge" src="assets/images/badge-google-play.svg" alt="Get it on Google Play" width="135" height="40" />
+        </div>
       </div>
     </section>
 
@@ -138,11 +150,8 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="brand footer-brand" href="/">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 64 64"><path d="M32 4C18.7 4 8 14.7 8 28c0 17.4 24 32 24 32s24-14.6 24-32C56 14.7 45.3 4 32 4Z" fill="currentColor"/><path d="M18 31c6-10 14-15 28-16-7 4-12 9-16 16h10l-16 18 4-14H18Z" class="brand-road"/></svg>
-          </span>
-          <span>BerksGo</span>
+        <a class="brand footer-brand" href="/" aria-label="BerksGo home">
+          <img class="brand-logo" src="assets/images/berksgo-logo.png" alt="BerksGo" width="1024" height="1024" />
         </a>
         <p>Operated by PistaNet Technologies LLC.</p>
       </div>
